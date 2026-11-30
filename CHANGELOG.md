@@ -56,6 +56,8 @@
 
 - Support AnnData zarr stores (`anndata_zarr`) in the `extract_uns_metadata` and `check_dataset_with_schema` components (PR #948).
 
+- Add `--input_runs` to `get_results` and `process_task_results`: the runs a benchmark attempted, as recorded by its workflow, so failed runs are reported and the trace is optional (PR #949).
+
 ## Bug fixes
 
 - Split results by `paramset_name` in `get_results` instead of merging all parameter sets of a method, and show each parameter set as a separate method in `render_report` (PR #946).
